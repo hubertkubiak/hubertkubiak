@@ -11,13 +11,13 @@ Hi, I'm Hubert 👋 I build complex business apps in **Angular and TypeScript**,
 |:--|:--|:--|
 | 🌱 **[Korzeń](https://github.com/hubertkubiak/restauracja_korzen)** · [demo](https://korzen.onrender.com/) | Lets a restaurant take orders, payments and bookings on its own site, with no platform commission | Angular SSR, Node.js, PostgreSQL, Stripe |
 | 🩺 **[Kolejkomat](https://github.com/hubertkubiak/kolejkomat)** · [site](https://hubertkubiak.github.io/kolejkomat/) | Finds the shortest public healthcare queue nearby, from a plain-language search | Angular, Ionic, Android |
+| 🐉 **[Łuska i Ciernie](https://github.com/hubertkubiak/luska_i_ciernie)** · [demo](https://luska-i-ciernie.onrender.com/) | Helps romantasy readers find books by trope, on server-rendered pages that search engines can index | Angular SSR, Express, SQLite |
 | 🤏 **[SmallPick](https://github.com/hubertkubiak/small-pick)** · [try it](https://hubertkubiak.github.io/small-pick/) | Fits photos under an upload limit without them ever leaving the device | React, PWA, Android |
 | 🗣️ **[wolacz](https://github.com/hubertkubiak/wolacz)** · [try it](https://hubertkubiak.github.io/wolacz/) | Greets Polish users correctly: *Cześć, Tomku!*, not *Cześć, Tomek!* | TypeScript, zero dependencies, npm |
-| 🏛️ **[Sejmik](https://github.com/hubertkubiak/sejmik)** | My Java playground: a strategy game where one veto can break the parliament | Java 21, Spring Boot, Angular |
 
-<sub>Korzeń is a fictional restaurant. Its demo runs on a free plan, so the first load can take about a minute.</sub>
+<sub>Korzeń is a fictional restaurant. Both demos run on a free plan, so the first load can take about a minute.</sub>
 
-**More under the hood:** [Signal Forms](https://github.com/hubertkubiak/delegat) · [micro-frontends](https://github.com/hubertkubiak/trio) · [gRPC in the browser](https://github.com/hubertkubiak/gavel) · [Cypress in CI](https://github.com/hubertkubiak/hot_desk) · [Angular SSR](https://github.com/hubertkubiak/luska_i_ciernie)
+**More under the hood:** [Signal Forms](https://github.com/hubertkubiak/delegat) · [micro-frontends](https://github.com/hubertkubiak/trio) · [gRPC in the browser](https://github.com/hubertkubiak/gavel) · [Cypress in CI](https://github.com/hubertkubiak/hot_desk) · [Java & Spring Boot](https://github.com/hubertkubiak/sejmik)
 
 ### 🧰 Toolbox
 
