@@ -36,3 +36,4 @@ Open to **senior frontend / Angular roles**, ideally with room to take on backen
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-hubertkubiak-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/hubertkubiak/)
 [![npm](https://img.shields.io/badge/npm-wolacz-CB3837?style=for-the-badge&logo=npm&logoColor=white)](https://www.npmjs.com/package/wolacz)
+[![npm](https://img.shields.io/badge/npm-ngx--signal--forms--pl-CB3837?style=for-the-badge&logo=npm&logoColor=white)](https://www.npmjs.com/package/ngx-signal-forms-pl)
