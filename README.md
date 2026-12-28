@@ -1,0 +1,37 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+  <img src="./assets/banner-light.svg" width="100%" alt="Hubert Kubiak-Zwoliński, Senior Frontend Developer. Angular and TypeScript, growing into full-stack.">
+</picture>
+
+Hi, I'm Hubert 👋 I build complex business apps in **Angular and TypeScript**, and have for 10+ years, across insurance, fintech, VOD and SaaS. I studied management, so I like to start with *what problem are we solving?*
+
+### 🚀 Things I've built
+
+| Project | The problem it solves | Built with |
+|:--|:--|:--|
+| 🌱 **[Korzeń](https://github.com/hubertkubiak/restauracja_korzen)** · [demo](https://korzen.onrender.com/) | Lets a restaurant take orders, payments and bookings on its own site, with no platform commission | Angular SSR, Node.js, PostgreSQL, Stripe |
+| 🩺 **[Kolejkomat](https://github.com/hubertkubiak/kolejkomat)** · [site](https://hubertkubiak.github.io/kolejkomat/) | Finds the shortest public healthcare queue nearby, from a plain-language search | Angular, Ionic, Capacitor |
+| 🤏 **[SmallPick](https://github.com/hubertkubiak/small-pick)** · [try it](https://hubertkubiak.github.io/small-pick/) | Fits photos under an upload limit without them ever leaving the device | React, PWA, Android |
+| 🗣️ **[wolacz](https://github.com/hubertkubiak/wolacz)** · [try it](https://hubertkubiak.github.io/wolacz/) | Greets Polish users correctly: *Cześć, Tomku!*, not *Cześć, Tomek!* | TypeScript, zero dependencies, npm |
+| 🏛️ **[Sejmik](https://github.com/hubertkubiak/sejmik)** | My Java playground: a strategy game where one veto can break the parliament | Java 21, Spring Boot, Angular |
+
+<sub>Korzeń is a fictional restaurant. Its demo runs on a free plan, so the first load can take about a minute.</sub>
+
+**More under the hood:** [Signal Forms](https://github.com/hubertkubiak/delegat) · [micro-frontends](https://github.com/hubertkubiak/trio) · [gRPC in the browser](https://github.com/hubertkubiak/gavel) · [Cypress in CI](https://github.com/hubertkubiak/hot_desk) · [Angular SSR](https://github.com/hubertkubiak/luska_i_ciernie)
+
+### 🧰 Toolbox
+
+**Core**
+
+<img src="https://skillicons.dev/icons?i=angular,ts,js,rxjs,sass,tailwind,jest,vitest,cypress" height="40" alt="Angular, TypeScript, JavaScript, RxJS, Sass, Tailwind CSS, Jest, Vitest, Cypress">
+
+**Growing into**
+
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,java,spring,postgres" height="40" alt="React, Node.js, Express, Java, Spring, PostgreSQL">
+
+### 💬 Let's talk
+
+Open to **senior frontend / Angular roles**, ideally with room to take on backend work.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-hubertkubiak-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/hubertkubiak/)
+[![npm](https://img.shields.io/badge/npm-wolacz-CB3837?style=for-the-badge&logo=npm&logoColor=white)](https://www.npmjs.com/package/wolacz)

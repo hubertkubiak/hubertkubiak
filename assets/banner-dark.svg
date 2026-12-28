@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 260" role="img" aria-label="Hubert Kubiak-Zwoliński, Senior Frontend Developer, growing into full-stack" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<defs><linearGradient id="g" x1="0" x2="1"><stop stop-color="#f0246e"/><stop offset="1" stop-color="#8b3dff"/></linearGradient></defs>
+<style>.full{animation:f 6s ease-in-out infinite}@keyframes f{50%{transform:translateY(-6px)}}@media (prefers-reduced-motion:reduce){.full{animation:none}}</style>
+<rect width="980" height="260" rx="16" fill="#14121f"/>
+<text x="44" y="118" font-size="38" font-weight="800" letter-spacing="-1" textLength="470" lengthAdjust="spacingAndGlyphs" fill="#f4f1fb">Hubert Kubiak-Zwoliński</text>
+<text x="44" y="156" font-size="22" font-weight="600" fill="#f0246e">Senior Frontend Developer</text>
+<text x="44" y="186" font-size="17" fill="#aaa3c2">Growing into full-stack, one layer at a time</text>
+<g class="l out"><path d="M700 184l120-44 120 44-120 44z" fill="#14121f"/><path d="M700 184l120-44 120 44-120 44z" fill="#1d1a2c" fill-opacity="1" stroke="#5a5278" stroke-width="1.5" stroke-dasharray="5 5"/><text x="684" y="185" text-anchor="end" font-size="16" font-weight="700" fill="#f4f1fb">Java</text><text x="684" y="204" text-anchor="end" font-size="13" fill="#aaa3c2">learning</text></g>
+<g class="l half"><path d="M700 132l120-44 120 44-120 44z" fill="#14121f"/><path d="M700 132l120-44 120 44-120 44z" fill="url(#g)" fill-opacity="0.45" stroke="#f0246e" stroke-width="1.5"/><text x="684" y="133" text-anchor="end" font-size="16" font-weight="700" fill="#f4f1fb">Node.js</text><text x="684" y="152" text-anchor="end" font-size="13" fill="#aaa3c2">side projects</text></g>
+<g class="l full"><path d="M700 80l120-44 120 44-120 44z" fill="#14121f"/><path d="M700 80l120-44 120 44-120 44z" fill="url(#g)" fill-opacity="1" stroke="#f0246e" stroke-width="1.5"/><text x="684" y="81" text-anchor="end" font-size="16" font-weight="700" fill="#f4f1fb">Angular</text><text x="684" y="100" text-anchor="end" font-size="13" fill="#aaa3c2">10+ years</text></g>
+</svg>
