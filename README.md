@@ -27,7 +27,7 @@ Hi, I'm Hubert 👋 I build complex business apps in **Angular and TypeScript**,
 
 **Growing into**
 
-<img src="https://skillicons.dev/icons?i=react,nodejs,express,java,postgres,sqlite,androidstudio" height="40" alt="React, Node.js, Express, Java, SQL (PostgreSQL, SQLite), Android">
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,java,postgres,mysql,androidstudio" height="40" alt="React, Node.js, Express, Java, SQL (PostgreSQL, MySQL), Android">
 
 ### 💬 Let's talk
 
