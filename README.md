@@ -13,6 +13,7 @@ Hi, I'm Hubert 👋 I build complex business apps in **Angular and TypeScript**,
 | 🩺 **[Kolejkomat](https://github.com/hubertkubiak/kolejkomat)** · [site](https://hubertkubiak.github.io/kolejkomat/) | Finds the shortest public healthcare queue nearby, from a plain-language search | Angular, Ionic, Android |
 | 🐉 **[Łuska i Ciernie](https://github.com/hubertkubiak/luska_i_ciernie)** · [demo](https://luska-i-ciernie.onrender.com/) | Helps romantasy readers find books by trope, on server-rendered pages that search engines can index | Angular SSR, Express, SQLite |
 | 🤏 **[SmallPick](https://github.com/hubertkubiak/small-pick)** · [try it](https://hubertkubiak.github.io/small-pick/) | Fits photos under an upload limit without them ever leaving the device | React, PWA, Android |
+| ✅ **[ngx-signal-forms-pl](https://github.com/hubertkubiak/ngx-signal-forms-pl)** · [try it](https://hubertkubiak.github.io/ngx-signal-forms-pl/) | Catches mistyped Polish IDs and account numbers (PESEL, NIP, IBAN) before a form is sent | Angular Signal Forms, zero dependencies, npm |
 | 🗣️ **[wolacz](https://github.com/hubertkubiak/wolacz)** · [try it](https://hubertkubiak.github.io/wolacz/) | Greets Polish users correctly: *Cześć, Tomku!*, not *Cześć, Tomek!* | TypeScript, zero dependencies, npm |
 
 <sub>Korzeń is a fictional restaurant. Both demos run on a free plan, so the first load can take about a minute.</sub>
