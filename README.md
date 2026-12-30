@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
-  <img src="./assets/banner-light.svg" width="100%" alt="Hubert Kubiak-Zwoliński, Senior Frontend Developer. Angular for 10+ years, React and Node.js in side projects, learning Java.">
+  <img src="./assets/banner-light.svg" width="100%" alt="Hubert Kubiak-Zwoliński, Senior Frontend Developer. Angular for 10+ years, React and Node.js in side projects, learning backend.">
 </picture>
 
 Hi, I'm Hubert 👋 I build complex business apps in **Angular and TypeScript**, and have for 10+ years, across insurance, fintech, VOD and SaaS. I studied management, so I like to start with *what problem are we solving?*
