@@ -24,7 +24,7 @@ Hi, I'm Hubert 👋 I build complex business apps in **Angular and TypeScript**,
 
 **Core**
 
-<img src="https://skillicons.dev/icons?i=angular,ts,js,rxjs,sass,jest,cypress" height="40" alt="Angular, TypeScript, JavaScript, RxJS, Sass, Jest, Cypress">
+<img src="https://skillicons.dev/icons?i=angular,ts,js,rxjs,sass,vitest,cypress" height="40" alt="Angular, TypeScript, JavaScript, RxJS, Sass, Vitest, Cypress">
 
 **Growing into**
 
